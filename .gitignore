@@ -1,0 +1,10 @@
+target/
+node_modules/
+server/dist/
+*.tsbuildinfo
+.DS_Store
+
+# Built by `cargo build`, then copied here for Zed dev-extension loading.
+extension.wasm
+# Copied from the repo root at publish time.
+server/README.md

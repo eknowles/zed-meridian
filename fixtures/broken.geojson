@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4326" } },
+  "bbox": [-0.2, 51.4, 0.1, 51.6],
+  "features": [
+    {
+      "type": "Feature",
+      "id": "a1",
+      "bbox": [0, 0, 1, 1],
+      "properties": { "name": "Unclosed and clockwise", "pop": 1200 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.13, 51.51],
+            [-0.13, 51.53],
+            [-0.1, 51.53],
+            [-0.1, 51.51]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a1",
+      "properties": { "name": "Swapped pair", "pop": 400, "extra": true },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [51.5074, -0.1278]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [0.0, 0.0],
+            [2.0, 2.0],
+            [2.0, 0.0],
+            [0.0, 2.0],
+            [0.0, 0.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Too precise", "pop": null },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-0.1276473829102938, 51.5072123456789012],
+          [-0.1276473829102938, 51.5072123456789012],
+          [-0.09, 51.52]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "No geometry" },
+      "geometry": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "rust",
+      "component": "meridian",
+      "include-component-in-tag": false,
+      "extra-files": [
+        { "type": "generic", "path": "extension.toml" }
+      ]
+    },
+    "server": {
+      "release-type": "node",
+      "component": "meridian-mcp"
+    }
+  },
+  "plugins": [
+    {
+      "type": "linked-versions",
+      "groupName": "meridian",
+      "components": ["meridian", "meridian-mcp"]
+    }
+  ],
+  "separate-pull-requests": false,
+  "changelog-sections": [
+    { "type": "feat", "section": "Features" },
+    { "type": "fix", "section": "Bug Fixes" },
+    { "type": "perf", "section": "Performance" },
+    { "type": "docs", "section": "Documentation", "hidden": false },
+    { "type": "chore", "section": "Chores", "hidden": true }
+  ]
+}

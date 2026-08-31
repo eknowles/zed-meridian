@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": { "ward": "Bloomsbury", "population": 12500, "borough": "Camden" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.13, 51.518],
+            [-0.12, 51.518],
+            [-0.12, 51.526],
+            [-0.13, 51.526],
+            [-0.13, 51.518]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": { "ward": "Holborn", "population": 9800, "borough": "Camden" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-0.12, 51.514],
+            [-0.108, 51.514],
+            [-0.108, 51.522],
+            [-0.12, 51.522],
+            [-0.12, 51.514]
+          ]
+        ]
+      }
+    }
+  ]
+}

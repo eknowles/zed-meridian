@@ -1,0 +1,57 @@
+{
+  "name": "@eknowles/meridian-mcp",
+  "version": "0.1.0",
+  "description": "Geospatial MCP server: GeoJSON linting, MapLibre style analysis, reprojection (incl. British National Grid), and tile math.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eknowles/zed-meridian.git",
+    "directory": "server"
+  },
+  "homepage": "https://github.com/eknowles/zed-meridian#readme",
+  "bugs": {
+    "url": "https://github.com/eknowles/zed-meridian/issues"
+  },
+  "keywords": [
+    "mcp",
+    "geojson",
+    "maplibre",
+    "gis",
+    "geospatial",
+    "proj4",
+    "british-national-grid",
+    "epsg-27700",
+    "zed"
+  ],
+  "type": "module",
+  "bin": {
+    "meridian-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "npm run build && node harness.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "proj4": "^2.22.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/proj4": "^2.5.6",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

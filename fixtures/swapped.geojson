@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "site": "Charing Cross" },
+      "geometry": { "type": "Point", "coordinates": [51.5074, -0.1278] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "site": "Greenwich" },
+      "geometry": { "type": "Point", "coordinates": [51.4779, -0.0015] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "site": "Impossible latitude" },
+      "geometry": { "type": "Point", "coordinates": [-0.1278, 151.5074] }
+    }
+  ]
+}
