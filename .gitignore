@@ -8,3 +8,4 @@ server/dist/
 extension.wasm
 # Copied from the repo root at publish time.
 server/README.md
+server/LICENSE
