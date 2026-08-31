@@ -1,6 +1,6 @@
 id = "meridian"
 name = "Meridian"
-version = "0.1.0" # x-release-please-version
+version = "0.2.0" # x-release-please-version
 schema_version = 1
 authors = ["Ed Knowles <ed.knowles@stunjelly.com>"]
 description = "Geospatial tools for the agent: GeoJSON linting, MapLibre style analysis, reprojection including British National Grid, and tile math."
